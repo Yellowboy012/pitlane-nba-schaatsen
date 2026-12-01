@@ -364,6 +364,50 @@ h1 span{color:var(--red);text-shadow:0 0 30px #e1060080}
 .wxr{width:6px;height:28px;background:#1b1b22;border-radius:3px;display:flex;align-items:flex-end;overflow:hidden}.wxr u{display:block;width:100%;background:#4aa3ff}.wxc em{font-style:normal;color:#8fb4ff;font-size:.65rem}
 .wxn{color:#c9c9d1;font-size:.8rem;margin-top:10px;line-height:1.5}
 @media(max-width:520px){.wxd{grid-template-columns:repeat(4,1fr)}}
+
+.wx.f1c{border-left-color:var(--red)}
+.fsr{display:grid;grid-template-columns:26px 1fr auto 44px;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line);font-size:.85rem}
+.fsp{font-family:Orbitron,sans-serif;font-weight:800;color:var(--mut);text-align:center}
+.fsn small{display:block;color:var(--mut);font-size:.7rem;margin-top:1px}
+.fsr b{font-family:Orbitron,sans-serif}.fsg{color:var(--mut);font-size:.72rem;text-align:right}
+
+.skmore{margin-top:8px;font-size:.75rem;color:#38bdf8;font-weight:700}
+.skhd{background:linear-gradient(135deg,#132331,#121216);border:1px solid var(--line);border-left:5px solid #38bdf8;border-radius:8px;padding:14px 16px}
+.skhd h3{font-family:Orbitron,sans-serif;font-size:1.2rem;margin:3px 0}
+.sklg{display:flex;flex-wrap:wrap;gap:12px;font-size:.75rem;color:var(--mut);margin:10px 0}
+.sklg span{display:flex;align-items:center;gap:5px}.sklg i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.sklg i.g,.skp.p1 i{background:#d4a017}.sklg i.s,.skp.p2 i{background:#b8bec6}.sklg i.b,.skp.p3 i{background:#cd7f32}
+.skr{display:grid;grid-template-columns:62px 1fr;gap:12px;background:var(--card);border:1px solid var(--line);border-left:4px solid #38bdf8;border-radius:8px;padding:12px 14px;margin-bottom:8px}
+.skt{font-family:Orbitron,sans-serif;font-weight:800;font-size:.95rem;color:#7dd3fc}
+.skb>b{font-size:.95rem}
+.skpod{display:grid;gap:4px;margin-top:8px}
+.skp{display:grid;grid-template-columns:14px 1fr auto;gap:8px;align-items:center;background:#0e0e11;border-radius:6px;padding:6px 10px;font-size:.86rem}
+.skp i{width:12px;height:12px;border-radius:50%}
+.skp small{color:var(--mut);font-size:.7rem;margin-left:6px}.skp em{font-style:normal;font-family:Orbitron,sans-serif;font-size:.78rem;color:#c9c9d1}
+.sknl{color:#ff9f1c;font-weight:700}
+.skp .sknl{background:#3a2208;border:1px solid #ff9f1c66;border-radius:4px;padding:0 6px}
+.sknls{margin-top:8px;font-size:.8rem;color:#c9c9d1;line-height:1.6}
+.skq{color:var(--mut);font-style:italic}.skq2{margin-top:6px;font-size:.78rem;color:var(--mut);font-style:italic}
+@media(max-width:520px){.skr{grid-template-columns:1fr;gap:4px}}
+
+.skday{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 12px 8px;margin:10px 0}
+.skdh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 2px 8px;border-bottom:1px solid var(--line);margin-bottom:4px}
+.skdh b{font-family:Orbitron,sans-serif;font-size:.85rem;color:#7dd3fc}
+.skdh b::first-letter{text-transform:uppercase}
+.skdh span{font-size:.75rem;color:var(--mut)}
+.skday .skr{background:none;border:0;border-bottom:1px solid #22222a;border-radius:0;margin:0;padding:10px 2px;grid-template-columns:64px 1fr}
+.skday .skr:last-child{border-bottom:0}
+.skr.past{opacity:.45}
+.skr.now{background:#0f2a17;border-radius:6px}
+.skb{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.skb .skinfo{flex-basis:100%;margin-top:2px}
+.sktag{flex:none;text-decoration:none;font-family:Orbitron,sans-serif;font-size:.6rem;font-weight:800;padding:3px 7px;border-radius:4px;color:#0a0a0c;line-height:1.2}
+.skgv{background:#f9a8d4}.skgm{background:#7dd3fc}.skgx{background:#c4b5fd}
+.sklive{color:#4cff7a;font-size:.72rem;font-weight:700}
+.skempty{background:#0e0e11;border:1px dashed var(--line);border-radius:8px;padding:12px 14px;color:var(--mut);font-size:.85rem;margin:10px 0}
+.skevh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:20px 0 4px;padding:10px 14px;background:linear-gradient(135deg,#132331,#121216);border-left:5px solid #38bdf8;border-radius:8px;cursor:pointer}
+.skevh b{font-family:Orbitron,sans-serif;font-size:.9rem}.skevh span{color:#38bdf8;font-size:.8rem}
+.skevh:hover{filter:brightness(1.15)}
 </style>
 </head>
 <body>
@@ -388,6 +432,7 @@ h1 span{color:var(--red);text-shadow:0 0 30px #e1060080}
   <div class="legend" id="legend"></div>
   <div class="next" id="next"></div>
   <div class="wx" id="wx"></div>
+  <div class="wx f1c" id="f1st" style="display:none"></div>
   
   <div class="hb"><button class="btn" onclick="ov.classList.add('open');setView('cal')">Race-kalender</button><button class="btn gh" onclick="ov.classList.add('open');setView('map')">Wereldkaart</button><button class="btn gh" onclick="ov.classList.add('open');setView('ring')">Nürburgring</button></div>
   <div class="games">
@@ -1117,15 +1162,16 @@ function detail(r){
  const nt=[((r.y===2026?NOTES:NOTES27)[r.n])||'',r.x==='s'&&!(r.y===2026&&NOTES[r.n])?'Sprintweekend: een extra kwalificatie en een korte sprintrace op de vrijdag/zaterdag.':''].filter(Boolean);
  const rng=r.s.getDate()===r.e.getDate()?wd.format(r.e):wd.format(r.s)+' t/m '+wd.format(r.e);
  const live=r.s<=now&&r.e>=now,isP=r.e<now;
- const w=`<div class="box" style="margin:0 0 10px">Alle tijden zijn Nederlandse tijd. ${r.TT?'Gebaseerd op het officiële tijdschema.':'De exacte starttijden zijn nog niet bevestigd; de dagen volgen het standaardweekend.'}</div>${sess}${nt.map(t=>`<div class="box">ℹ️ ${t}</div>`).join('')}`;
+ const w=`<div class="box" style="margin:0 0 10px">Alle tijden zijn Nederlandse tijd. ${r.lv?'Automatisch bijgewerkt met de actuele F1-tijden.':r.TT?'Gebaseerd op het officiële tijdschema.':'De exacte starttijden zijn nog niet bevestigd; de dagen volgen het standaardweekend.'}</div>${sess}${nt.map(t=>`<div class="box">ℹ️ ${t}</div>`).join('')}`;
  const story=S[cid]?S[cid].map(p=>`<p class="sty">${linkNames(p)}</p>`).join(''):(c?`<div class="box">${c[4]}</div>`:'');
  const b=c?`<div class="facts"><div class="fact"><small>Baan</small><b style="font-size:.85rem">${c[0]}</b></div><div class="fact"><small>Locatie</small><b style="font-size:.85rem">${c[1]}</b></div><div class="fact"><small>${c[5]?'Ondergrond':'Lengte'}</small><b style="font-size:${c[5]?'.8rem':'1rem'}">${c[2]}</b></div><div class="fact"><small>${c[5]?'Parcours':'Bochten'}</small><b style="font-size:${c[5]?'.8rem':'1rem'}">${c[3]}</b></div></div><div style="margin-top:16px">${story}</div><div class="box">Lengte en aantal bochten zijn bij benadering. Klik op een naam in rood voor een biografie.</div>`:`<div class="box">Voor deze baan heb ik nog geen eigen gegevens. Locatie: ${r.p}.</div>`;
  return{head:`<button class="back" id="bk">← Terug naar de kalender</button><div class="dhero" style="--c:${col}">${ico(r.k)}<div><div class="dtc">${CAT[r.k][0].toUpperCase()} · ${r.y}</div><h3>${r.n}</h3><div class="dts">${cn} · ${rng}</div><div class="dts" style="color:${live?'#4cff7a':'var(--mut)'}">${live?'● Raceweekend is bezig':isP?'Afgelopen':'Over '+Math.max(1,Math.ceil((r.s-now)/864e5))+' dagen'}</div></div></div><div class="tabs"><button data-t="w" class="on">Weekend</button><button data-t="d">Deelnemers</button><button data-t="b">Baan</button><button data-t="n">Winnaars</button></div>`,tabs:{w,d:lineHtml(r),b,n:winHtml(r)}}}
 let inDet=false;
-function openDetail(y,i){const d=detail(ALL[y][i]);$('dt').innerHTML=d.head+'<div id="tp"></div>';
- const show=t=>{$('tp').innerHTML=d.tabs[t];$('dt').querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t))};
+function openDetail(y,i){const ev=ALL[y][i],d=detail(ev);let cur='w';$('dt').innerHTML=d.head+'<div id="tp"></div>';
+ const show=t=>{cur=t;$('tp').innerHTML=d.tabs[t];$('dt').querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t))};
  $('dt').querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>show(b.dataset.t));
- $('bk').onclick=closeDetail;show('w');$('sheet').classList.add('det');inDet=true;$('dt').scrollTop=0}
+ $('bk').onclick=closeDetail;show('w');
+ if(ev.k==='F1'&&ev.y===2026&&ev.e<now)f1Result(ev).then(x=>{if(x){d.tabs.n=x+d.tabs.n;if(cur==='n'&&inDet)show('n')}});$('sheet').classList.add('det');inDet=true;$('dt').scrollTop=0}
 function closeDetail(){$('sheet').classList.remove('det');inDet=false}
 let yr=ALL[2026].some(r=>r.e>=now)?2026:2027,flt='ALL',past=false;
 function bar(){
@@ -1652,7 +1698,7 @@ function rgDraw(){const evs=rgEvents(yr),list=evs.filter(r=>(rgF==='ALL'||r.t===
 const dtd=d=>Math.ceil((d-now)/864e5);
 const fdate=(a,b)=>{const f=new Intl.DateTimeFormat('nl-NL',{day:'numeric',month:'short'});return b&&b!==a?f.format(new Date(a+'T12:00'))+' – '+f.format(new Date(b+'T12:00')):f.format(new Date(a+'T12:00'))};
 const rel2=d=>{const n=dtd(d);return n<0?'afgelopen':n===0?'vandaag':n===1?'morgen':'over '+n+' dagen'};
-function pgOpen(k){pgClose();const el=$(k==='sk'?'pgsk':'pgnb');el.classList.add('on');el.scrollTop=0;if(k==='sk')skDraw();else nbDraw()}
+function pgOpen(k){pgClose();const el=$(k==='sk'?'pgsk':'pgnb');el.classList.add('on');el.scrollTop=0;if(k==='sk'){skDet=null;skDraw()}else{nbDraw();nbSync()}}
 function pgClose(){['pgsk','pgnb'].forEach(i=>$(i).classList.remove('on'))}
 const pgNav=k=>`<nav class="pgnav"><a onclick="pgClose()">← Motorsport</a><a class="${k==='sk'?'on':''}" onclick="pgOpen('sk')">Schaatsen</a><a class="${k==='nb'?'on':''}" onclick="pgOpen('nb')">NBA</a></nav>`;
 // --- Schaatsen
@@ -1662,22 +1708,93 @@ const SKM=[['1000 m vrouwen','Jutta Leerdam','Femke Kok','Miho Takagi','Olympisc
 const SKP={'Femke Kok':['Langebaan · Nederland','Olympisch kampioene op de 500 meter in Milaan met een olympisch record van 36,49. Ze is de eerste Nederlandse vrouw die goud pakte op die afstand. Daarnaast won ze zilver op de 1000 meter. Ze is houdster van het wereldrecord op de 500 meter (36,09) en won de World Cup op de 1000 meter in 2025-26.'],'Jutta Leerdam':['Langebaan · Nederland','Olympisch kampioene op de 1000 meter in Milaan (olympisch record 1:12.31) en zilver op de 500 meter. Ze is tweevoudig wereldkampioene en driemaal Europees kampioene op de 1000 meter en won in 2022 al olympisch zilver.'],'Jenning de Boo':['Langebaan · Nederland','Won in Milaan zilver op zowel de 500 als de 1000 meter, beide keren achter Jordan Stolz.'],'Jordan Stolz':['Langebaan · Verenigde Staten','Amerikaans fenomeen dat in Milaan olympisch goud won op de 500 en de 1000 meter en zilver op de 1500 meter.'],'Joep Wennemars':['Langebaan · Nederland','Nederlandse sprinter die in Milaan start op de 500, 1000 en 1500 meter. Hij schaatst voor Thialf-fans en staat in de promotie voor World Cup 3 in Heerenveen.'],'Kjeld Nuis':['Langebaan · Nederland','Won in Milaan brons op de 1500 meter. Hij werd in 2018 olympisch kampioen op zowel de 1000 als de 1500 meter.'],'Jorrit Bergsma':['Langebaan · Nederland','Olympisch kampioen op de massastart in Milaan. In 2014 won hij al olympisch goud op de 10.000 meter.'],'Marijke Groenewoud':['Langebaan · Nederland','Olympisch kampioene op de massastart in Milaan.'],'Merel Conijn':['Langebaan · Nederland','Won in Milaan zilver op de 5000 meter.'],'Miho Takagi':['Langebaan · Japan','Won in Milaan brons op de 500 en de 1000 meter. In 2022 won ze olympisch goud op de 1000 meter.'],'Ning Zhongyan':['Langebaan · China','Won in Milaan goud op de 1500 meter en brons op de 1000 meter.']};
 const SKN=Object.keys(SKP);
 const skl=t=>SKN.reduce((s,n)=>s.split(n).join(`<a class="skn" data-n="${n}">${n}</a>`),t);
-const SKT={'World Cup Kwalificatietoernooi (WCKT)':`<div class="skprog"><div><b>Vrijdag 30 oktober · 18:00–22:15</b><span>5000 m mannen · 1e 500 m mannen · 1500 m vrouwen · 2e 500 m mannen</span><em>Live op NPO 3</em></div><div><b>Zaterdag 31 oktober · 14:10–17:40</b><span>3000 m vrouwen · 1e 500 m vrouwen · 1500 m mannen · 2e 500 m vrouwen · Sprint Marathon mannen en vrouwen</span><em>Live op NPO 1</em></div><div><b>Zondag 1 november</b><span>Het toernooi bevat ook de massastart en de ploegenachtervolging. Het exacte programma en de tijden heb ik niet gevonden.</span><em>Live op NPO 1</em></div></div>`};
 let skTab='cal',skF='ALL';
 function skSet(t){skTab=t;skDraw()}
 function skFilt(f){skF=f;skDraw()}
-function skDraw(){const nx=SKE.find(e=>e.e>=now&&e.c==='LB');
- const tabs=[['cal','Kalender'],['oly','Olympische Spelen 2026'],['ska','Schaatsers'],['tv','Tijden en tv'],['how','Zo werkt het seizoen']];
+// ================= Long track: programme per event =================
+// days: [date, time window (or ''), [[start time NL, race, note], ...]]
+// An empty start time means the race is inside the day's window but has no exact time yet.
+const SKD={
+'World Cup Kwalificatietoernooi (WCKT)':{tz:'Nederlandse tijd',tv:'Vrijdag NPO 3, zaterdag en zondag NPO 1, ook via NOS.nl.',
+ info:'Hier bepalen de Nederlandse schaatsers wie naar de eerste World Cups mag. Op vrijwel elke afstand plaatsen de vijf snelsten zich. De 500 meter wordt twee keer gereden; de snelste tijd telt.',
+ days:[['2026-10-30','18:00–22:15',[['18:00','5000 m mannen',''],['20:00','1e 500 m mannen',''],['20:46','1500 m vrouwen',''],['21:52','2e 500 m mannen','']]],
+  ['2026-10-31','14:10–18:40',[['14:10','3000 m vrouwen',''],['15:27','1e 500 m vrouwen',''],['16:13','1500 m mannen',''],['17:14','2e 500 m vrouwen',''],['17:38','Sprint Marathon vrouwen',''],['18:19','Sprint Marathon mannen','']]],
+  ['2026-11-01','12:00–18:45',[['12:00','10.000 m mannen',''],['14:10','5000 m vrouwen',''],['15:24','1000 m vrouwen',''],['16:17','1000 m mannen',''],['17:08','Massastart vrouwen',''],['17:26','Massastart mannen',''],['17:56','Ploegenachtervolging vrouwen',''],['18:19','Ploegenachtervolging mannen','']]]]},
+'ISU World Cup 1':{tz:'Nederlandse tijd (in Beijing 7 uur later)',tv:'NOS (NPO en NOS.nl).',
+ info:'Eerste World Cup van het seizoen, in het National Speed Skating Oval in Beijing. Het programma toont de A-divisie; de B-divisie rijdt telkens eerder op de dag.',
+ days:[['2026-11-13','',[['10:00','3000 m vrouwen',''],['10:56','5000 m mannen',''],['12:14','1000 m vrouwen',''],['12:47','1000 m mannen','']]],
+  ['2026-11-14','',[['10:00','1e 500 m vrouwen',''],['10:28','1e 500 m mannen',''],['11:07','1500 m vrouwen',''],['11:47','1500 m mannen','']]],
+  ['2026-11-15','',[['10:00','Ploegenachtervolging vrouwen',''],['10:28','Ploegenachtervolging mannen',''],['11:06','2e 500 m vrouwen',''],['11:34','2e 500 m mannen',''],['12:17','Eliminatie-massastart vrouwen','Nieuwe vorm van de massastart, met afvallers per ronde.'],['12:38','Eliminatie-massastart mannen','']]]]},
+'ISU World Cup 2':{tz:'Nederlandse tijd (in Obihiro 8 uur later)',tv:'NOS (NPO en NOS.nl).',
+ info:'Tweede World Cup, in de overdekte baan van Obihiro in Japan. Door het tijdsverschil zijn de races in Nederland in de vroege ochtend.',
+ days:[['2026-11-20','',[['06:35','1000 m vrouwen',''],['07:10','1000 m mannen',''],['07:45','3000 m vrouwen',''],['08:45','5000 m mannen','']]],
+  ['2026-11-21','',[['06:35','1e 500 m vrouwen',''],['07:05','1e 500 m mannen',''],['07:40','1500 m vrouwen',''],['08:20','1500 m mannen','']]],
+  ['2026-11-22','',[['06:35','Mixed relay halve finale','Eén man en één vrouw per land.'],['07:15','Ploegenachtervolging vrouwen',''],['07:43','Ploegenachtervolging mannen',''],['08:21','2e 500 m vrouwen',''],['08:49','2e 500 m mannen',''],['09:28','Mixed relay finale','']]]]},
+'ISU World Cup 3':{tz:'Nederlandse tijd',tv:'Vrijdag vanaf 19:20 op NPO 3, zaterdag vanaf 14:05 en zondag vanaf 14:35 op NPO 1. Ook live via de NOS-app en NOS.nl.',
+ info:'De enige World Cup in Nederland, en de enige waar de 5000 m vrouwen en 10.000 m mannen worden verreden. Het programma toont de A-divisie; de B-divisie rijdt elke dag eerder. Tijden onder voorbehoud.',
+ days:[['2026-12-04','18:55–21:45',[['18:55','5000 m vrouwen',''],['20:06','1500 m mannen',''],['20:56','1000 m vrouwen','']]],
+  ['2026-12-05','14:15–18:00',[['14:15','10.000 m mannen',''],['16:21','1500 m vrouwen',''],['17:12','1000 m mannen','']]],
+  ['2026-12-06','14:45–17:55',[['14:45','500 m vrouwen',''],['15:13','500 m mannen',''],['15:56','Mixed relay halve finale','Eén man en één vrouw per land.'],['16:44','Massastart vrouwen',''],['17:05','Massastart mannen',''],['17:37','Mixed relay finale','']]]]},
+'ISU World Cup 4':{tz:'Nederlandse tijd',tv:'NOS: vrijdag vanaf 16:45.',
+ info:'Laatste World Cup van 2026, in de Sørmarka Arena in Stavanger. Het programma van zaterdag en zondag is nog niet gepubliceerd.',
+ days:[['2026-12-11','',[['17:00','500 m vrouwen',''],['17:30','500 m mannen',''],['18:05','1500 m vrouwen',''],['18:45','1500 m mannen','']]],
+  ['2026-12-12','',[]],['2026-12-13','',[]]]},
+'OK NK Allround en Sprint':{tz:'Nederlandse tijd',tv:'NOS.',
+ info:'Twee Nederlandse kampioenschappen tegelijk in Thialf. Allround: vier afstanden van kort tot lang. Sprint: twee keer 500 en twee keer 1000 meter. Thialf heeft per dag een tijdvenster gepubliceerd; de starttijd per afstand volgt nog.',
+ days:[['2026-12-27','10:50–17:48',[['','Allround: 500 m vrouwen en mannen',''],['','Sprint: 1e 500 m vrouwen en mannen',''],['','Sprint: 1e 1000 m vrouwen en mannen',''],['','Allround: 3000 m vrouwen',''],['','Allround: 5000 m mannen','']]],
+  ['2026-12-28','10:25–17:49',[['','Allround: 1500 m vrouwen en mannen',''],['','Sprint: 2e 500 m vrouwen en mannen',''],['','Sprint: 2e 1000 m vrouwen en mannen',''],['','Allround: 5000 m vrouwen',''],['','Allround: 10.000 m mannen','Alleen voor de beste acht na drie afstanden.']]]]},
+'ISU EK Allround en Sprint':{tz:'Nederlandse tijd',tv:'NOS.',info:'Europese kampioenschappen allround en sprint in Thialf. Allround: vrouwen 500, 3000, 1500 en 5000 meter; mannen 500, 5000, 1500 en 10.000 meter. Sprint: twee keer 500 en twee keer 1000 meter. De dagindeling en tijden zijn nog niet gepubliceerd.',days:[]},
+'OK NK Afstanden':{tz:'Nederlandse tijd',tv:'NOS.',info:'Op het NK Afstanden in Thialf worden de tickets voor het WK Afstanden in Beijing verdiend, op alle afstanden plus massastart en ploegenachtervolging. Het tijdschema is nog niet gepubliceerd.',days:[]},
+'ISU World Cup 5':{tz:'Nederlandse tijd',tv:'NOS.',info:'World Cup in de Utah Olympic Oval, op grote hoogte en een van de snelste banen ter wereld. Door het tijdsverschil vallen de races in Nederland laat in de avond of in de nacht. Het programma is nog niet gepubliceerd.',days:[]},
+'ISU World Cup 6':{tz:'Nederlandse tijd',tv:'NOS.',info:'Laatste World Cup van het seizoen, in de Olympic Oval van Calgary. Het programma is nog niet gepubliceerd, en of de mixed relay wordt verreden staat nog niet vast.',days:[]},
+'ISU WK Afstanden':{tz:'Nederlandse tijd (in Beijing 7 uur later)',tv:'NOS.',info:'Het hoogtepunt van het seizoen, over vier dagen in het National Speed Skating Oval in Beijing. Op het programma: alle afstanden van 500 tot 10.000 meter, massastart, ploegenachtervolging en teamsprint. De dagindeling en tijden zijn nog niet gepubliceerd.',days:[]},
+'Viking Race':{tz:'Nederlandse tijd',tv:'',info:'Internationale wedstrijd voor junioren in Thialf, die het nationale seizoen afsluit. Het programma is nog niet gepubliceerd.',days:[]}};
+let skDet=null;
+function skOpen(n){skDet=n;skDraw();document.getElementById('pgsk').scrollTop=0}
+function skBack(){skDet=null;skDraw()}
+const skDay=new Intl.DateTimeFormat('nl-NL',{weekday:'long',day:'numeric',month:'long'});
+// Women / men / mixed tag, derived from the race name
+const skG=n=>/mixed/i.test(n)?['MIX','skgx']:/vrouwen en mannen/.test(n)?['V+M','skgx']:/vrouwen/.test(n)?['V','skgv']:/mannen/.test(n)?['M','skgm']:['','']
+const skAt=(d,t)=>t?new Date(d+'T'+t+':00'):null;
+// Flat list of every race with an exact time, used for "next race" and the Programma tab
+const skAll=()=>Object.entries(SKD).flatMap(([ev,D])=>D.days.flatMap(([d,w,items])=>items.map(([t,n,note])=>({ev,d,w,t,n,note,at:skAt(d,t)}))));
+const skNext=()=>skAll().filter(x=>x.at&&x.at.getTime()+40*6e4>Date.now()).sort((a,b)=>a.at-b.at)[0];
+function skRow(d,[t,n,note]){const at=skAt(d,t),[g,gc]=skG(n),dur=40*6e4;
+ const st=!at?'':at.getTime()+dur<Date.now()?'past':at<=Date.now()?'now':'';
+ return`<div class="skr ${st}"><div class="skt">${t||'<span class="skq">tijd volgt</span>'}</div><div class="skb">${g?`<u class="sktag ${gc}">${g}</u>`:''}<b>${n}</b>${st==='now'?'<span class="sklive">● NU</span>':''}${note?`<div class="skinfo">${note}</div>`:''}</div></div>`}
+function skDetail(){const e=SKE.find(x=>x.n===skDet),D=SKD[skDet];if(!e||!D)return'';
+ const live=e.s<=now&&e.e>=now,past=e.e<now;
+ let h=`<button class="back" onclick="skBack()">← Terug naar de kalender</button><div class="skhd"><div class="dtc" style="color:#38bdf8">LANGEBAAN · PROGRAMMA</div><h3>${e.n}</h3><div class="dts">${e.p} · ${fdate(e.a,e.b)}</div><div class="dts" style="color:${live?'#4cff7a':'var(--mut)'}">${live?'● Nu bezig':past?'Afgelopen':rel2(e.s)}</div></div>`;
+ h+=`<div class="sklg"><span><u class="sktag skgv">V</u>vrouwen</span><span><u class="sktag skgm">M</u>mannen</span><span><u class="sktag skgx">MIX</u>gemengd</span><span>Alle tijden: ${D.tz}</span></div>`;
+ if(D.tv)h+=`<div class="box" style="margin-top:0"><b>Kijken:</b> ${D.tv}</div>`;
+ h+=`<div class="box">${D.info}</div>`;
+ if(!D.days.length)h+='<div class="skempty">Het dagprogramma en de starttijden zijn nog niet gepubliceerd. Ze worden hier toegevoegd zodra ze bekend zijn.</div>';
+ D.days.forEach(([d,w,items])=>{h+=`<div class="skday"><div class="skdh"><b>${skDay.format(new Date(d+'T12:00'))}</b>${w?`<span>${w}</span>`:''}</div>`+(items.length?items.map(it=>skRow(d,it)).join(''):'<div class="skempty" style="margin:0">Programma voor deze dag nog niet gepubliceerd.</div>')+'</div>'});
+ h+='<p class="foot">Bronnen: schaatsen.nl, ISU, Thialf, NOS en sportmedia. Tijden onder voorbehoud.</p>';
+ return h}
+
+function skDraw(){if(skDet&&SKD[skDet]){$('pgsk').innerHTML=`<div class="pgs" style="--ac:#38bdf8">${pgNav('sk')}`+skDetail()+'</div>';return}skDrawMain()}
+function skDrawMain(){const nx=SKE.find(e=>e.e>=now&&e.c==='LB');
+ const tabs=[['cal','Kalender'],['tv','Programma'],['oly','Olympische Spelen 2026'],['ska','Schaatsers'],['how','Zo werkt het seizoen']];
  let h=`<div class="pgs" style="--ac:#38bdf8">${pgNav('sk')}<div class="pgt"><div class="tag" style="color:#38bdf8">PITLANE ICE</div><h1 class="pgh1">Schaatsen <span style="color:#38bdf8">2026–2027</span></h1><p class="sub">Alle World Cups, NK's, EK en WK, plus de Olympische winnaars van Milaan.</p></div>`;
- if(nx)h+=`<div class="pgc" style="--ac:#38bdf8"><small>VOLGENDE LANGEBAANWEDSTRIJD</small><b>${nx.n}</b><span>${nx.p} · ${fdate(nx.a,nx.b)}</span><em>${rel2(nx.s)}</em></div>`;
+ const nr=skNext();if(nr){const m=Math.round((nr.at-Date.now())/6e4);h+=`<div class="pgc" style="--ac:#38bdf8;cursor:pointer" onclick="skOpen('${nr.ev.replace(/'/g,"\\'")}')"><small>EERSTVOLGENDE LANGEBAANRACE</small><b>${nr.n}</b><span>${nr.ev} · ${SKE.find(e=>e.n===nr.ev).p}</span><em>${skDay.format(nr.at)} om ${nr.t} · ${m<=0?'nu bezig':m<60?'over '+m+' min':m<1440?'over '+Math.floor(m/60)+' u '+m%60+' min':(()=>{const n=Math.round((new Date(nr.at).setHours(0,0,0,0)-new Date().setHours(0,0,0,0))/864e5);return n===1?'morgen':'over '+n+' dagen'})()}</em></div>`}else if(nx)h+=`<div class="pgc" style="--ac:#38bdf8"><small>VOLGENDE LANGEBAANWEDSTRIJD</small><b>${nx.n}</b><span>${nx.p} · ${fdate(nx.a,nx.b)}</span><em>${rel2(nx.s)}</em></div>`;
  h+=`<div class="pgtabs">${tabs.map(([k,n])=>`<button class="${k===skTab?'on':''}" onclick="skSet('${k}')">${n}</button>`).join('')}</div>`;
  if(skTab==='cal'){h+=`<div class="wmf">${[['ALL','Alles'],...Object.entries(SKC).map(([k,v])=>[k,v[0]])].map(([k,n])=>`<button class="f ${k===skF?'on':''}" onclick="skFilt('${k}')">${k==='ALL'?'':`<i style="--c:${SKC[k][1]}"></i>`}${n}</button>`).join('')}</div>`;
   let last='';SKE.filter(e=>skF==='ALL'||e.c===skF).forEach(e=>{const m=mm.format(e.s);if(m!==last){h+=`<div class="mon" style="color:#38bdf8">${m}</div>`;last=m}const live=e.s<=now&&e.e>=now,c=SKC[e.c][1];
-   h+=`<div class="r ${e.e<now?'past':''} ${live?'live':''}" style="--c:${c};cursor:default"><div class="d"><b>${e.s.getDate()===e.e.getDate()?e.s.getDate():e.s.getDate()+'–'+e.e.getDate()}</b><small>${dm.format(e.e).toUpperCase()}</small></div><div class="n">${e.n}<small>${e.p}</small>${e.i?`<div class="skinfo">${e.i}</div>`:''}${SKT[e.n]||''}</div><div class="side"><span class="c">${SKC[e.c][0].toUpperCase()}</span><span class="cd ${live?'l':''}">${live?'● NU BEZIG':rel2(e.s)}</span></div></div>`});
-  h+='<p class="foot">Bron: schaatsen.nl en Thialf. De Shorttrack World Tour 3 en andere kleinere wedstrijden heb ik niet gevonden. Tijden zijn alleen bekend voor het WCKT, zie het tabblad Tijden en tv.</p>'}
+   const ix=SKE.indexOf(e),cl=!!SKD[e.n];h+=`<div class="r ${e.e<now?'past':''} ${live?'live':''}" style="--c:${c};cursor:${cl?'pointer':'default'}" ${cl?`onclick="skOpen(SKE[${ix}].n)"`:''}><div class="d"><b>${e.s.getDate()===e.e.getDate()?e.s.getDate():e.s.getDate()+'–'+e.e.getDate()}</b><small>${dm.format(e.e).toUpperCase()}</small></div><div class="n">${e.n}<small>${e.p}</small>${e.i?`<div class="skinfo">${e.i}</div>`:''}${SKD[e.n]?`<div class="skmore">${SKD[e.n].days.length?'Programma met tijden bekijken ›':'Programma volgt ›'}</div>`:''}</div><div class="side"><span class="c">${SKC[e.c][0].toUpperCase()}</span><span class="cd ${live?'l':''}">${live?'● NU BEZIG':rel2(e.s)}</span></div></div>`});
+  h+='<p class="foot">Bron: schaatsen.nl en Thialf. De Shorttrack World Tour 3 en andere kleinere wedstrijden heb ik niet gevonden. Klik op een langebaanwedstrijd voor het programma per dag, de tijden en de uitslagen.</p>'}
  if(skTab==='oly'){h+=`<div class="box" style="margin:0 0 12px">Olympische Winterspelen van Milaan-Cortina, februari 2026: de langebaanuitslagen die ik kon controleren. Klik op een naam voor een korte uitleg.</div>`+SKM.map(([d,g,s,b,n])=>`<div class="medr"><b>${d}</b><div class="meds"><span><i style="background:#d4a017"></i>${g?skl(g):'–'}</span><span><i style="background:#9aa0a6"></i>${skl(s)}</span><span><i style="background:#cd7f32"></i>${b?skl(b):'–'}</span></div>${n?`<small>${n}</small>`:''}</div>`).join('')+'<p class="foot">Nederland won bij het langebaanschaatsen onder meer goud op de 1000 en 500 meter bij de vrouwen en op de massastart bij mannen en vrouwen.</p>'}
  if(skTab==='ska'){h+='<div class="skg">'+SKN.map(n=>`<button class="skc" data-n="${n}"><b>${n}</b><span>${SKP[n][0]}</span></button>`).join('')+'</div>'}
- if(skTab==='tv'){h+=`<div class="box" style="margin:0 0 12px"><b>Wat is bekend?</b><br>Alleen het World Cup Kwalificatietoernooi (30 oktober tot en met 1 november in Thialf) heeft een gepubliceerd programma met tijden. De programma's van de World Cups, de NK's, het EK en het WK heb ik nog niet gevonden. Die verschijnen meestal pas kort voor het weekend.</div><div class="dtc" style="color:#38bdf8;margin:6px 0">WCKT · NEDERLANDSE TIJD</div>`+SKT['World Cup Kwalificatietoernooi (WCKT)']+`<div class="box" style="margin-top:12px"><b>Waar kijk je?</b><br>De NOS en de KNSB sloten op 15 september 2026 een akkoord van vier jaar over de Nederlandse evenementen, zoals het kwalificatietoernooi en de NK's. De NOS heeft dit seizoen ook de internationale rechten voor de World Cups, het EK en het WK. Het WCKT is op vrijdag 30 oktober te zien op NPO 3 en op zaterdag 31 oktober en zondag 1 november op NPO 1.</div><div class="dtc" style="color:#38bdf8;margin:16px 0 6px">STATUS PER WEDSTRIJD</div>`+SKE.filter(e=>e.c==='LB'||e.c==='ST').map(e=>`<div class="skst"><span>${fdate(e.a,e.b)}</span><b>${e.n}</b><em class="${SKT[e.n]?'ok':''}">${SKT[e.n]?'Tijden bekend':'Tijden nog niet gevonden'}</em></div>`).join('')}
+ if(skTab==='tv'){
+  // Every remaining day of every long-track event, in date order
+  const days=Object.entries(SKD).flatMap(([ev,D])=>D.days.map(([d,w,items])=>({ev,d,w,items,tv:D.tv}))).filter(x=>new Date(x.d+'T23:59')>=now).sort((a,b)=>a.d.localeCompare(b.d));
+  h+='<div class="box" style="margin:0 0 12px">Het programma van alle komende langebaanwedstrijden, per dag, in Nederlandse tijd. Klik op de naam van een wedstrijd voor de volledige info.</div>';
+  let lastEv='';days.forEach(x=>{const e=SKE.find(s=>s.n===x.ev);
+   if(x.ev!==lastEv){h+=`<div class="skevh" onclick="skOpen('${x.ev.replace(/'/g,"\\'")}')"><b>${x.ev}</b><span>${e?e.p:''} ›</span></div>`;lastEv=x.ev}
+   h+=`<div class="skday"><div class="skdh"><b>${skDay.format(new Date(x.d+'T12:00'))}</b>${x.w?`<span>${x.w}</span>`:''}</div>`+(x.items.length?x.items.map(it=>skRow(x.d,it)).join(''):'<div class="skempty" style="margin:0">Programma voor deze dag nog niet gepubliceerd.</div>')+'</div>'});
+  const later=SKE.filter(e=>e.c==='LB'&&SKD[e.n]&&!SKD[e.n].days.length&&e.e>=now);
+  if(later.length)h+=`<div class="dtc" style="color:#38bdf8;margin:18px 0 8px">PROGRAMMA VOLGT</div>`+later.map(e=>`<div class="skst" style="cursor:pointer" onclick="skOpen('${e.n.replace(/'/g,"\\'")}')"><span>${fdate(e.a,e.b)}</span><b>${e.n}</b><em>${e.p}</em></div>`).join('');
+ }
  if(skTab==='how'){h+=`<div class="box">Het langebaanseizoen draait om zes World Cups, waarin punten worden verdiend op de 500, 1000, 1500, 3000/5000 en 10.000 meter, de massastart en de ploegenachtervolging.</div><div class="box">Het seizoen begint in Thialf met het World Cup Kwalificatietoernooi: daar bepalen Nederlandse schaatsers wie naar de eerste World Cups mag. Daarna volgen de World Cups in Beijing, Obihiro, Heerenveen en Stavanger, de NK's in december en januari, het EK in Thialf en twee World Cups in Noord-Amerika.</div><div class="box">Het NK Afstanden in januari is extra belangrijk: daar verdienen de rijders hun tickets voor het WK Afstanden in Beijing, eind februari.</div><div class="box">Thialf in Heerenveen wordt het schaatshart van de wereld genoemd. In het eerste weekend van december is de World Cup hier midden in het Sinterklaasweekend.</div>`}
  $('pgsk').innerHTML=h+'</div>';$('pgsk').querySelectorAll('.skc').forEach(b=>b.onclick=()=>showSk(b.dataset.n))}
 function showSk(n){const d=SKP[n];if(!d)return;$('dm').innerHTML=`<div class="dmc" style="border-top-color:#38bdf8"><button class="x" id="dx" aria-label="Sluiten">✕</button><div class="dtc" style="color:#38bdf8">${d[0].toUpperCase()}</div><h3>${n}</h3><p>${d[1]}</p></div>`;$('dm').classList.add('on');$('dx').onclick=closeDrv}
@@ -1852,7 +1969,7 @@ const NBTV={N:'NBC / Peacock',E:'ESPN',P:'Prime Video',A:'ABC',K:'Peacock / NBCS
 const NBMN=[['2026-10','Oktober 2026'],['2026-11','November 2026'],['2026-12','December 2026'],['2027-01','Januari 2027'],['2027-02','Februari 2027'],['2027-03','Maart 2027'],['2027-04','April 2027']];
 const nbPlayed=g=>g.utc.getTime()+3.5*36e5<Date.now();
 const NBGU=()=>NBGM.filter(g=>!nbPlayed(g));
-let nbTab='season',nbF={team:'ALL',month:'2026-10',tv:false,cup:false,limit:150};
+let nbTab='season',nbF={team:'ALL',month:(()=>{const d=new Date(),k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');return NBMN.some(x=>x[0]===k)?k:'ALL'})(),tv:false,cup:false,limit:150};
 function nbSet(t){nbTab=t;nbDraw()}
 function nbTeam(c){nbF={team:c,month:'ALL',tv:false,cup:false,limit:150};nbTab='games';nbDraw();document.getElementById('pgnb').scrollTop=0}
 const nbRow=g=>{const A=NBN[g.a],H=NBN[g.h];return`<div class="gmr2 ${g.plus?'late':'early'}"><div class="gt1"><span class="tc" style="--c:${A.c}">${g.a}</span><b>${A.n}</b><i>${g.neu?'vs':'@'}</i><span class="tc" style="--c:${H.c}">${g.h}</span><b>${H.n}</b></div><div class="gt2"><em>${g.nl}${g.plus?' (+1 dag)':''}</em><small>${g.et} ET</small>${g.plus?'':'<u class="bd mn">🌙 Vóór middernacht</u>'}${g.cup?'<u class="bd cu">NBA Cup</u>':''}${g.tv?`<u class="bd tv">${NBTV[g.tv]}</u>`:''}${g.ven?`<u class="bd vn">${NBV[g.ven]}</u>`:''}</div></div>`};
@@ -1864,12 +1981,12 @@ function nbDraw(){const ms=NBA_OPEN-Date.now(),dd=Math.max(0,Math.floor(ms/864e5
  if(nbTab==='season'){
   const U=NBGU(),tvn=U.filter(g=>g.tv).length,cn=U.filter(g=>g.cup).length,bd={};U.forEach(g=>{const k=g.y+'-'+String(g.m).padStart(2,'0')+'-'+String(g.dd).padStart(2,'0');bd[k]=(bd[k]||0)+1});const busy=Object.entries(bd).sort((a,b)=>b[1]-a[1])[0];
   h+=`<div class="facts" style="margin-bottom:14px"><div class="fact"><small>Nog te spelen</small><b>${U.length}</b></div><div class="fact"><small>Per team</small><b>80</b></div><div class="fact"><small>NBA Cup-groepsduels</small><b>${cn}</b></div><div class="fact"><small>Nationale tv-duels</small><b>${tvn}</b></div><div class="fact" style="border-color:#f97316"><small>Vóór middernacht (NL)</small><b style="color:#ffb84d">${U.filter(g=>!g.plus).length}</b></div><div class="fact"><small>Drukste speeldag</small><b style="font-size:.85rem">${busy[0].slice(8)}-${busy[0].slice(5,7)} · ${busy[1]} duels</b></div></div>`+
-  NBK.map(([a,b,t,i])=>{const s=new Date(a+'T12:00'),isF=t==='NBA Finals';return`<div class="tlr ${(b?new Date(b+'T23:59'):s)<now?'past':''}"><div class="tld"><b>${isF?'Juni':fdate(a,b)}</b><small>${isF?'2027':rel2(s)}</small></div><div class="tlt"><b>${t}</b>${i?`<span>${i}</span>`:''}</div></div>`}).join('')+'<p class="foot">Bron: NBA (officiële schema, stand 13 augustus 2026, onder voorbehoud). Het reguliere seizoen loopt van 20 oktober 2026 tot en met 11 april 2027. De lijst bevat 1.200 vooraf geplande wedstrijden; de overige wedstrijden van de 1.230 komen later, na de NBA Cup.</p>'}
+  nbSyncNote()+NBK.map(([a,b,t,i])=>{const s=new Date(a+'T12:00'),isF=t==='NBA Finals';return`<div class="tlr ${(b?new Date(b+'T23:59'):s)<now?'past':''}"><div class="tld"><b>${isF?'Juni':fdate(a,b)}</b><small>${isF?'2027':rel2(s)}</small></div><div class="tlt"><b>${t}</b>${i?`<span>${i}</span>`:''}</div></div>`}).join('')+'<p class="foot">Bron: NBA (officiële schema, stand 13 augustus 2026, onder voorbehoud). Het reguliere seizoen loopt van 20 oktober 2026 tot en met 11 april 2027. De lijst bevat 1.200 vooraf geplande wedstrijden; de overige wedstrijden van de 1.230 komen later, na de NBA Cup.</p>'}
  if(nbTab==='games'){const F=nbF;let L=NBGU().filter(g=>(F.team==='ALL'||g.a===F.team||g.h===F.team)&&(F.month==='ALL'||(g.y+'-'+String(g.m).padStart(2,'0'))===F.month)&&(!F.tv||g.tv)&&(!F.cup||g.cup)&&(!F.early||!g.plus));
   h+=`<div class="gfl"><select class="rsel" onchange="nbF.team=this.value;nbF.limit=150;nbDraw()"><option value="ALL">Alle teams</option>${Object.entries(NBN).sort((a,b)=>a[1].n.localeCompare(b[1].n)).map(([c,t])=>`<option value="${c}" ${c===F.team?'selected':''}>${t.n}</option>`).join('')}</select><select class="rsel" onchange="nbF.month=this.value;nbF.limit=150;nbDraw()"><option value="ALL">Hele seizoen</option>${NBMN.map(([v,n])=>`<option value="${v}" ${v===F.month?'selected':''}>${n}</option>`).join('')}</select><label class="wck"><input type="checkbox" ${F.tv?'checked':''} onchange="nbF.tv=this.checked;nbF.limit=150;nbDraw()"> Alleen tv-wedstrijden</label><label class="wck"><input type="checkbox" ${F.cup?'checked':''} onchange="nbF.cup=this.checked;nbF.limit=150;nbDraw()"> Alleen NBA Cup</label><label class="wck early-ck"><input type="checkbox" ${F.early?'checked':''} onchange="nbF.early=this.checked;nbF.limit=150;nbDraw()"> Alleen wedstrijden vóór middernacht (NL)</label></div>`;
   if(F.team!=='ALL'){const T=NBN[F.team],all=NBGU().filter(g=>g.a===F.team||g.h===F.team),home=all.filter(g=>g.h===F.team&&!g.neu).length,nx=all.find(g=>g.utc>new Date());
    h+=`<div class="box" style="margin:10px 0;border-left:4px solid ${T.c}"><b style="font-family:Orbitron,sans-serif">${T.n}</b><br>${all.length} wedstrijden nog te spelen: ${home} thuis, ${all.length-home} uit of op een neutrale plek. ${all.filter(g=>g.cup).length} NBA Cup-duels en ${all.filter(g=>g.tv).length} duels op nationale tv.${nx?`<br>Eerstvolgende wedstrijd: ${nx.a===F.team?'bij '+NBN[nx.h].n:'tegen '+NBN[nx.a].n} · ${wd.format(nx.dt)} om ${nx.nl} NL-tijd.`:''}</div>`}
-  h+=`<div class="qr" style="text-align:left;margin:8px 0">${L.length} wedstrijden, waarvan <b style="color:#ffb84d">${L.filter(g=>!g.plus).length} vóór middernacht</b> (fel gemarkeerd, de rest is gedimd). Gespeelde wedstrijden verdwijnen automatisch uit de lijst. Tijden zijn Nederlandse tijd, met de Amerikaanse oostkusttijd (ET) erbij. "(+1 dag)" betekent dat het in Nederland na middernacht is.</div>`;
+  h+=`<div class="qr" style="text-align:left;margin:8px 0">${L.length} wedstrijden, waarvan <b style="color:#ffb84d">${L.filter(g=>!g.plus).length} vóór middernacht</b> (fel gemarkeerd, de rest is gedimd). Gespeelde wedstrijden verdwijnen automatisch uit de lijst${NBL.state==='done'?' en het programma wordt live bijgewerkt':''}. Tijden zijn Nederlandse tijd, met de Amerikaanse oostkusttijd (ET) erbij. "(+1 dag)" betekent dat het in Nederland na middernacht is.</div>`;
   let last='';L.slice(0,F.limit).forEach(g=>{const k=g.m+'-'+g.dd;if(k!==last){h+=`<div class="mon" style="color:#f97316">${wd.format(g.dt)}</div>`;last=k}h+=nbRow(g)});
   if(L.length>F.limit)h+=`<div style="text-align:center;margin:14px"><button class="qn" onclick="nbF.limit+=250;nbDraw()">Toon meer (${L.length-F.limit} te gaan)</button></div>`;
   if(!L.length)h+='<div class="box">Geen wedstrijden met deze filters.</div>'}
@@ -1879,8 +1996,98 @@ function nbDraw(){const ms=NBA_OPEN-Date.now(),dd=Math.max(0,Math.floor(ms/864e5
  $('pgnb').innerHTML=h+'</div>';}
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('.skn');if(a){e.preventDefault();showSk(a.dataset.n)}});
 
+// ================= Live data =================
+// Everything below runs in the visitor's browser when the page opens.
+// If a source is down or changes shape, we keep the built-in data, so the
+// page never ends up emptier than the static version.
+const jget=async(url,ms=7000)=>{const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),ms);
+ try{const r=await fetch(url,{signal:ctl.signal});return r.ok?await r.json():null}catch(e){return null}finally{clearTimeout(to)}};
+const nlTime=new Intl.DateTimeFormat('nl-NL',{timeZone:'Europe/Amsterdam',hour:'2-digit',minute:'2-digit'});
+
+// ----- F1 via Jolpica (community-run successor of the Ergast API) -----
+const F1API='https://api.jolpi.ca/ergast/f1';
+const F1SES=[['FirstPractice','Training 1'],['SecondPractice','Training 2'],['ThirdPractice','Training 3'],['SprintQualifying','Sprintkwalificatie'],['SprintShootout','Sprintkwalificatie'],['Sprint','Sprint'],['Qualifying','Kwalificatie']];
+const F1L={sched:false,stand:null,last:null,at:null};
+// Jolpica times are UTC ("13:30:00Z"); sessions without a time are skipped
+const f1When=o=>o&&o.date&&o.time?new Date(o.date+'T'+o.time):null;
+// Map Jolpica names onto our driver profiles ("Andrea Kimi Antonelli" -> "Kimi Antonelli")
+const f1Name=d=>{const fam=d.familyName||'',k=Object.keys(DRV).find(n=>n.split(' ').slice(-1)[0]===fam.split(' ').slice(-1)[0]&&n.includes(fam));return k||((d.givenName||'')+' '+fam).trim()};
+
+function f1Merge(races){
+ const evs=ALL[2026].filter(r=>r.k==='F1');let n=0;
+ races.forEach(rc=>{const rt=f1When(rc);if(!rt)return;
+  // Match on the nearest weekend: race-day UTC dates drift (Las Vegas runs into Sunday UTC)
+  const ev=evs.map(e=>({e,d:Math.abs(rt-e.e)})).filter(x=>x.d<3*864e5).sort((a,b)=>a.d-b.d)[0];if(!ev)return;
+  const tt=F1SES.map(([k,l])=>({t:f1When(rc[k]),l})).filter(x=>x.t);tt.push({t:rt,l:'Race'});
+  const r=ev.e;r.TT=tt.sort((a,b)=>a.t-b.t);r.round=+rc.round;r.lv=1;n++});
+ return n}
+
+async function f1Live(){
+ const [sch,st,last]=await Promise.all([jget(`${F1API}/2026/races/?format=json`),jget(`${F1API}/2026/driverstandings/?format=json`),jget(`${F1API}/2026/last/results/?format=json`)]);
+ const races=sch&&sch.MRData&&sch.MRData.RaceTable&&sch.MRData.RaceTable.Races;
+ if(races&&races.length&&f1Merge(races)){F1L.sched=true;heroNext();draw()}
+ const sl=st&&st.MRData&&st.MRData.StandingsTable&&st.MRData.StandingsTable.StandingsLists;
+ if(sl&&sl[0])F1L.stand={round:+sl[0].round,rows:sl[0].DriverStandings||[]};
+ const lr=last&&last.MRData&&last.MRData.RaceTable&&last.MRData.RaceTable.Races;
+ if(lr&&lr[0])F1L.last=lr[0];
+ F1L.at=new Date();f1Card()}
+
+function f1Card(){const el=$('f1st');if(!el)return;const s=F1L.stand;if(!s||!s.rows.length){el.style.display='none';return}
+ const lead=+s.rows[0].points;
+ el.innerHTML=`<div class="wxh"><b>F1 WK-stand 2026</b><span class="wxb live">● LIVE</span></div><div class="wxt">Na ronde ${s.round} · bijgewerkt ${nlTime.format(F1L.at)}</div>`+
+  s.rows.slice(0,5).map(d=>{const nm=f1Name(d.Driver),tm=(d.Constructors||[{}])[0].name||'';return`<div class="fsr"><span class="fsp">${d.position}</span><span class="fsn">${linkNames(nm)}<small>${tm}</small></span><b>${d.points}</b><small class="fsg">${+d.points===lead?'':'-'+(lead-+d.points)}</small></div>`}).join('')+
+  (F1L.last?`<div class="wxn">Laatste race: <b>${F1L.last.raceName}</b> · ${(F1L.last.Results||[]).slice(0,3).map(x=>x.position+'. '+f1Name(x.Driver)).join(' · ')}</div>`:'');
+ el.style.display=''}
+
+// Results for a finished race, shown on top of the "Winnaars" tab
+async function f1Result(r){if(!r.round)return'';const j=await jget(`${F1API}/2026/${r.round}/results/?format=json`);
+ const rc=j&&j.MRData&&j.MRData.RaceTable&&j.MRData.RaceTable.Races&&j.MRData.RaceTable.Races[0];if(!rc||!rc.Results)return'';
+ return`<div class="box" style="margin:0 0 8px"><b>Uitslag ${r.n} 2026</b> <span class="wxb live" style="margin-left:6px">● LIVE</span></div>`+rc.Results.slice(0,10).map(x=>{const nm=f1Name(x.Driver);
+  return`<div class="srow wn" style="grid-template-columns:34px 1fr auto"><b>${x.position}</b><span>${linkNames(nm)} <small style="color:var(--mut)">${(x.Constructor||{}).name||''}</small></span><span class="st">${x.Time?x.Time.time:x.status} · ${x.points} pt</span></div>`}).join('')}
+
+const nbSyncNote=()=>NBL.state==='done'?`<div class="box" style="margin:0 0 12px;border-left:4px solid #4cff7a"><span class="wxb live">● LIVE</span> Programma automatisch bijgewerkt om ${nlTime.format(NBL.at)} voor de komende 14 dagen${NBL.added+NBL.moved+NBL.removed?`: ${NBL.added} toegevoegd, ${NBL.moved} met een nieuwe tijd, ${NBL.removed} verplaatst of afgelast`:', geen wijzigingen'}.</div>`:NBL.state==='busy'?'<div class="box" style="margin:0 0 12px">Programma bijwerken...</div>':NBL.state==='failed'?'<div class="box" style="margin:0 0 12px">Het programma kon nu niet automatisch worden bijgewerkt. Je ziet het ingebouwde programma.</div>':'';
+// ----- NBA schedule sync via ESPN -----
+// Pulls the next two weeks and patches NBGM in place: updated tip-off times,
+// games that only get scheduled later (NBA Cup knockouts and the post-Cup
+// games) and games that were moved or postponed.
+const ESPN_NBA='https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard';
+const ESPN_AB={GS:'GSW',NY:'NYK',SA:'SAS',NO:'NOP',UTAH:'UTA',WSH:'WAS'},eAb=a=>ESPN_AB[a]||a;
+const etFmt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const etParts=d=>{const o={};etFmt.formatToParts(d).forEach(p=>o[p.type]=p.value);return o};
+const NBS_TV=names=>{const s=names.join(' ');return/ABC/.test(s)?'A':/ESPN/.test(s)?'E':/Prime/.test(s)?'P':/NBC/.test(s)?'N':/Peacock/.test(s)?'K':''};
+const NBL={state:'idle',at:null,added:0,moved:0,removed:0};
+
+function nbGame(ev){const c=(ev.competitions||[])[0]||{},cp=c.competitors||[],aw=cp.find(x=>x.homeAway==='away'),hm_=cp.find(x=>x.homeAway==='home');
+ if(!aw||!hm_)return null;const a=eAb(aw.team.abbreviation),h=eAb(hm_.team.abbreviation);if(!NBN[a]||!NBN[h])return null;
+ const utc=new Date(ev.date),p=etParts(utc),y=+p.year,m=+p.month,dd=+p.day;
+ const nat=(c.broadcasts||[]).filter(b=>b.market==='national').flatMap(b=>b.names||[]);
+ const tp=((ev.status||{}).type||{});
+ return{y,m,dd,a,h,neu:!!c.neutralSite,et:p.hour+':'+p.minute,utc,nl:nlTf.format(utc),plus:+nlDf.format(utc)!==dd,tv:NBS_TV(nat),cup:/Cup/i.test(JSON.stringify(c.notes||[])+(ev.name||'')),ven:'',dt:new Date(y,m-1,dd,12),off:/POSTPONED|CANCELED/.test(tp.name||'')}}
+
+async function nbSync(){if(NBL.state!=='idle')return;NBL.state='busy';
+ const days=[...Array(14)].map((_,i)=>{const p=etParts(new Date(Date.now()+i*864e5));return p.year+p.month+p.day});
+ const res=await Promise.all(days.map(d=>jget(`${ESPN_NBA}?dates=${d}`)));
+ let ok=0;
+ res.forEach((j,i)=>{if(!j||!Array.isArray(j.events)||!j.events.length)return;ok++;
+  const y=+days[i].slice(0,4),m=+days[i].slice(4,6),dd=+days[i].slice(6,8);
+  const fresh=j.events.map(nbGame).filter(Boolean),keep=new Set();
+  fresh.forEach(g=>{const k=g.a+'@'+g.h;
+   const ex=NBGM.find(x=>x.y===y&&x.m===m&&x.dd===dd&&x.a===g.a&&x.h===g.h);
+   if(g.off){if(ex){NBGM.splice(NBGM.indexOf(ex),1);NBL.removed++}return}
+   keep.add(k);
+   if(ex){if(ex.utc.getTime()!==g.utc.getTime()){Object.assign(ex,{utc:g.utc,et:g.et,nl:g.nl,plus:g.plus});NBL.moved++}if(!ex.tv&&g.tv)ex.tv=g.tv}
+   else{NBGM.push(g);NBL.added++}});
+  // Anything ESPN no longer lists on this date has been moved elsewhere.
+  // Skip this when ESPN returns far fewer games than we expect (partial response).
+  const exp=NBGM.filter(x=>x.y===y&&x.m===m&&x.dd===dd).length;
+  if(fresh.length>=exp*0.6)NBGM.filter(x=>x.y===y&&x.m===m&&x.dd===dd&&!keep.has(x.a+'@'+x.h)).forEach(x=>{NBGM.splice(NBGM.indexOf(x),1);NBL.removed++})});
+ NBGM.sort((a,b)=>a.utc-b.utc);
+ NBL.state=ok?'done':'failed';NBL.at=new Date();
+ const p=document.getElementById('pgnb');if(p&&p.classList.contains('on'))nbDraw()}
+
 // startpagina
 $('legend').innerHTML=['F1','WEC','GT3','INDY','MOTO'].map(k=>`<div style="color:${CAT[k][1]}">${ico(k)}<span style="color:var(--mut)">${CAT[k][0]}</span></div>`).join('');
+function heroNext(){
 const up=ALL[2026].filter(r=>r.e>=now);
 if(up.length){const n=up[0],live=n.s<=now,dd=Math.ceil((n.s-now)/864e5);
  const ns=ALL[2026].flatMap(r=>(r.TT||[]).map(z=>({...z,r}))).filter(z=>z.t>now&&!/Training|Warm/.test(z.l)).sort((a,b)=>a.t-b.t)[0];
@@ -1888,9 +2095,9 @@ if(up.length){const n=up[0],live=n.s<=now,dd=Math.ceil((n.s-now)/864e5);
   nsT=`<div class="ns"><small>Eerstvolgende sessie</small><br><em>${ns.l} · ${ns.r.n}</em><br>${wd.format(ns.t)} om ${hm(ns.t)} (over ${txt})</div>`}
  $('next').innerHTML=`<small>${live?'Nu bezig':'Volgende race'}</small><b>${n.n}</b><em>${live?'Race-weekend is bezig':dd+' dagen te gaan'}</em> · ${n.p}<div class="chips">${chips(n)}</div>${nsT}`+
  '<small style="display:block;margin-top:14px">Hierna</small>'+up.slice(1,5).map(r=>`<div class="up"><span>${r.n}</span><span>${CAT[r.k][0]} · ${wd.format(r.e)}</span></div>`).join('')}
-else $('next').innerHTML='<small>Seizoen 2026</small><b>Dit seizoen zit erop</b>Bekijk de kalender van 2027.';
-bar();draw();wxLoad();
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('pgsk').classList.contains('on')||$('pgnb').classList.contains('on')){if($('dm').classList.contains('on'))closeDrv();else pgClose();return}if($('tw').classList.contains('on')){twClose();return}if($('ct').classList.contains('on')){ctClose();return}if($('dvres')||document.getElementById('dvres')){document.getElementById('dvres').remove()}else if($('ps').classList.contains('on'))psClose();else if($('dv').classList.contains('on'))dvClose();else if($('qz').classList.contains('on'))qClose();else if($('gm').classList.contains('on'))gClose();else if($('dm').classList.contains('on'))closeDrv();else if(inDet)closeDetail();else ov.classList.remove('open')}});
+else $('next').innerHTML='<small>Seizoen 2026</small><b>Dit seizoen zit erop</b>Bekijk de kalender van 2027.';}
+heroNext();bar();draw();wxLoad();f1Live();
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('pgsk').classList.contains('on')||$('pgnb').classList.contains('on')){if($('dm').classList.contains('on'))closeDrv();else if(skDet&&$('pgsk').classList.contains('on'))skBack();else pgClose();return}if($('tw').classList.contains('on')){twClose();return}if($('ct').classList.contains('on')){ctClose();return}if($('dvres')||document.getElementById('dvres')){document.getElementById('dvres').remove()}else if($('ps').classList.contains('on'))psClose();else if($('dv').classList.contains('on'))dvClose();else if($('qz').classList.contains('on'))qClose();else if($('gm').classList.contains('on'))gClose();else if($('dm').classList.contains('on'))closeDrv();else if(inDet)closeDetail();else ov.classList.remove('open')}});
 </script>
 </body>
 </html>
