@@ -682,9 +682,27 @@ DTM|DTM Red Bull Ring|Spielberg, Oostenrijk|0423|0425
 DTM|DTM Oschersleben|Oschersleben, Duitsland|0507|0509
 DTM|DTM Lausitzring|Klettwitz, Duitsland|0618|0620
 DTM|DTM Norisring|Neurenberg, Duitsland|0702|0704
+DTM|DTM Zandvoort|Zandvoort, Nederland|0806|0808
 DTM|DTM Nürburgring|Nürburgring, Duitsland|0820|0822
 DTM|DTM Sachsenring|Sachsenring, Duitsland|0924|0926
-DTM|DTM Hockenheim (finale)|Hockenheim, Duitsland|1008|1010`;
+DTM|DTM Hockenheim (finale)|Hockenheim, Duitsland|1008|1010
+INDY|GP van St. Petersburg|St. Petersburg, USA|0307|0307|n
+INDY|Phoenix Grand Prix|Phoenix, USA|0313|0313|n
+INDY|GP van Arlington|Arlington, USA|0321|0321|n
+INDY|GP van Alabama|Barber Motorsports Park, USA|0404|0404|n
+INDY|GP van Long Beach|Long Beach, USA|0418|0418|n
+INDY|Kansas Speedway|Kansas City, USA|0508|0508|n
+INDY|GP van Indianapolis|Indianapolis, USA|0515|0515|n
+INDY|Indianapolis 500|Indianapolis, USA|0530|0530|n
+INDY|GP van Detroit|Detroit, USA|0606|0606|n
+INDY|Gateway|St. Louis, USA|0613|0613|n
+INDY|Road America|Elkhart Lake, USA|0627|0627|n
+INDY|Honda Indy 200|Mid-Ohio, USA|0704|0704|n
+INDY|GP van Barcelona|Montmeló, Spanje|0718|0718|n
+INDY|GP van Portland|Portland, USA|0801|0801|n
+INDY|GP van Markham|Markham, Canada|0815|0815|n
+INDY|Milwaukee Mile (race 1 en 2)|Milwaukee, USA|0828|0829
+INDY|GP van Monterey (finale)|Laguna Seca, USA|0905|0905|n`;
 // Starttijden in Nederlandse tijd: 'MMDD HH:MM Sessie'
 const T={
 'GP Singapore':'1009 10:30 Training 1|1009 14:30 Sprintkwalificatie|1010 11:00 Sprint|1010 15:00 Kwalificatie|1011 14:00 Race',
@@ -727,7 +745,7 @@ const chips=r=>{
  const base=r.S.map(([d,l])=>`<span class="ch ${cls(l)} ${sameDay(d,now)?'td':''}"><b>${l}</b> · ${wd.format(d)}</span>`).join('');
  return base+(r.y===2026&&r.e>=now?'<span class="ch tv">⏱ tijden volgen</span>':'')};
 
-const NOTES27={'Rally d\'Italia (Rome)':'Nieuw in 2027. De Italiaanse ronde verhuist van Sardinië naar Rome (asfalt).','Rally US':'Eerste WRC-ronde in de Verenigde Staten sinds 1988, gebaseerd rond Knoxville.','Rally Schotland':'Eerste Britse WRC-ronde sinds 2019, gebaseerd in Aberdeen.','Rally Saudi-Arabië (finale)':'Keert in 2027 terug als seizoensfinale, nadat de rally in 2026 werd geschrapt.','Rallye Monte-Carlo':'Het eerste raceweekend met de nieuwe WRC27-auto\'s.','Rally Kroatië':'Derde asfaltronde op rij, gevolgd door de Canarische Eilanden en Japan.','DTM Zandvoort':'De datum van de DTM in Zandvoort (augustus 2027) heb ik niet gevonden.'};
+const NOTES27={'Rally d\'Italia (Rome)':'Nieuw in 2027. De Italiaanse ronde verhuist van Sardinië naar Rome (asfalt).','Rally US':'Eerste WRC-ronde in de Verenigde Staten sinds 1988, gebaseerd rond Knoxville.','Rally Schotland':'Eerste Britse WRC-ronde sinds 2019, gebaseerd in Aberdeen.','Rally Saudi-Arabië (finale)':'Keert in 2027 terug als seizoensfinale, nadat de rally in 2026 werd geschrapt.','Rallye Monte-Carlo':'Het eerste raceweekend met de nieuwe WRC27-auto\'s.','Rally Kroatië':'Derde asfaltronde op rij, gevolgd door de Canarische Eilanden en Japan.','DTM Zandvoort':'Race 9 en 10 van het DTM-seizoen, op 6 t/m 8 augustus 2027.','GP van Barcelona':'Nieuw in 2027: IndyCar rijdt op het Circuit de Barcelona-Catalunya.','Kansas Speedway':'Nieuw op de IndyCar-kalender, eind november 2026 toegevoegd. Race op zaterdag.','Milwaukee Mile (race 1 en 2)':'Dubbele ovalrace: zaterdag 28 en zondag 29 augustus.'};
 const NOTES={'Rally Italia Sardegna':'Seizoensfinale van het WRC in 2026. Elfyn Evans won de titel in de slotetappe.','DTM Hockenheim (finale)':'Seizoensfinale van de DTM in 2026.','TCR World Tour Macau (finale)':'Finale van de TCR World Tour, op het stratenparcours van Macau.','GP Singapore':'Sprintweekend: sprintkwalificatie vrijdag, sprint zaterdag. Avondrace onder kunstlicht.','3 Hours of Portimão':'Race verplaatst naar zaterdagavond om niet te botsen met de WEC in Barcelona.','GP Las Vegas':'Sessies worden in de avond lokale tijd gereden, in Nederland dus in de vroege ochtend.','GP Bahrein (in Maleisië)':'Vervangende race: de Bahrein-GP werd dit jaar in Sepang gereden.','GP Azerbeidzjan':'Race op zaterdag, kwalificatie op vrijdag.','MotoGP Indonesië':'Q1 en Q2 vormen samen de kwalificatie.','MotoGP Maleisië':'Q1 en Q2 vormen samen de kwalificatie.','GP Qatar':'Door onrust in het Midden-Oosten bestaat een noodplan met Imola (niet bevestigd).','GP Abu Dhabi (finale)':'Door onrust in het Midden-Oosten bestaat een noodplan met Imola (niet bevestigd).','6 Hours of Barcelona':'Vervangt de geschrapte Qatar 1812 km. Tijdschema nog niet bevestigd.','6 Hours of Monza':'Vervangt de geschrapte 8 Hours of Bahrain.','Indianapolis 8 Hour':'Finale van de Intercontinental GT Challenge, tegelijk met GT World Challenge America.','24 Hours of Spa':'Valt in 2027 op hetzelfde weekend als de IMSA-race in Watkins Glen.','Bathurst 12 Hour':'In 2027 een evenement van vier dagen (donderdag t/m zondag).'};
 // naam, plaats, lengte, bochten, tekst
 const C={
@@ -1735,10 +1753,11 @@ const SKD={
  days:[['2026-12-04','18:55–21:45',[['18:55','5000 m vrouwen',''],['20:06','1500 m mannen',''],['20:56','1000 m vrouwen','']]],
   ['2026-12-05','14:15–18:00',[['14:15','10.000 m mannen',''],['16:21','1500 m vrouwen',''],['17:12','1000 m mannen','']]],
   ['2026-12-06','14:45–17:55',[['14:45','500 m vrouwen',''],['15:13','500 m mannen',''],['15:56','Mixed relay halve finale','Eén man en één vrouw per land.'],['16:44','Massastart vrouwen',''],['17:05','Massastart mannen',''],['17:37','Mixed relay finale','']]]]},
-'ISU World Cup 4':{tz:'Nederlandse tijd',tv:'NOS: vrijdag vanaf 16:45.',
- info:'Laatste World Cup van 2026, in de Sørmarka Arena in Stavanger. Het programma van zaterdag en zondag is nog niet gepubliceerd.',
+'ISU World Cup 4':{tz:'Nederlandse tijd',tv:'NPO 1: vrijdag vanaf 16:45, zaterdag vanaf 14:05. Ook via NOS.nl.',
+ info:'Laatste World Cup van 2026, in de Sørmarka Arena in Stavanger. De afstanden per dag komen van de ISU; de starttijden voor zaterdag en zondag volgen nog.',
  days:[['2026-12-11','',[['17:00','500 m vrouwen',''],['17:30','500 m mannen',''],['18:05','1500 m vrouwen',''],['18:45','1500 m mannen','']]],
-  ['2026-12-12','',[]],['2026-12-13','',[]]]},
+  ['2026-12-12','',[['','1000 m vrouwen',''],['','1000 m mannen',''],['','3000 m vrouwen',''],['','5000 m mannen','']]],
+  ['2026-12-13','',[['','500 m vrouwen',''],['','500 m mannen',''],['','Massastart vrouwen',''],['','Massastart mannen',''],['','Teamsprint vrouwen','Drie rijders per land, drie ronden.'],['','Teamsprint mannen','']]]]},
 'OK NK Allround en Sprint':{tz:'Nederlandse tijd',tv:'NOS.',
  info:'Twee Nederlandse kampioenschappen tegelijk in Thialf. Allround: vier afstanden van kort tot lang. Sprint: twee keer 500 en twee keer 1000 meter. Thialf heeft per dag een tijdvenster gepubliceerd; de starttijd per afstand volgt nog.',
  days:[['2026-12-27','10:50–17:48',[['','Allround: 500 m vrouwen en mannen',''],['','Sprint: 1e 500 m vrouwen en mannen',''],['','Sprint: 1e 1000 m vrouwen en mannen',''],['','Allround: 3000 m vrouwen',''],['','Allround: 5000 m mannen','']]],
